@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "liblib-picture-generator": {
+      "command": "python",
+      "args": ["path/to/your/picture.py"],
+      "env": {
+        "LIBLIB_ACCESS_KEY": "your-access-key-here",
+        "LIBLIB_SECRET_KEY": "your-secret-key-here",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

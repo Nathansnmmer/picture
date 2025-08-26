@@ -1,0 +1,5 @@
+# LiblibAI 文生图 MCP工具依赖包
+fastmcp>=2.11.0
+requests>=2.32.0
+uvicorn>=0.35.0
+pydantic>=2.11.0
